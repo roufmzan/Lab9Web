@@ -2,8 +2,8 @@
 
 |                |                    |
 | ------------------ | ------------------ |
-|      _Nama_    | Dwi Okta Ramadhani |
-|      _NIM_     |      312410056     |
+|      _Nama_    | Rouf Muhammad Fauzan |
+|      _NIM_     |      312410157     |
 |     _Kelas_    |      TI.24.A1      |
 |  _Mata Kuliah_ | Bahasa Pemrograman Web 1 |
 
@@ -32,7 +32,6 @@ Hanya pengguna yang sudah login yang bisa mengakses halaman utama `index.php`.
   - Ikon dari Font Awesome
   - Efek UI sederhana dengan `assets/main.js`
 
-<img width="1911" height="1117" alt="Cuplikan layar 2025-11-24 134453" src="https://github.com/user-attachments/assets/38109df4-c0e0-4c23-885c-d5fd7e8dd312" />
 <img width="1919" height="1120" alt="Cuplikan layar 2025-11-24 134707" src="https://github.com/user-attachments/assets/fac268c3-9e65-4fb2-809c-58b205a2f5d9" />
 
 
@@ -118,7 +117,6 @@ CREATE TABLE data_barang (
 - Buat database dan tabel seperti di bagian *Persiapan Database*.  
 - Buka browser dan akses: `http://localhost/lab9_php_modular/`  
   - Jika belum login → otomatis diarahkan ke `modules/auth/login.php`.  
-  - Login dengan user yang sudah dibuat (`dwiokta / 12345678` atau akun dari `register.php`).
 
 ## Alur Autentikasi Singkat
 
